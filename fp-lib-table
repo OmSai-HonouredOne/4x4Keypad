@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "devices") (type "KiCad") (uri "/mnt/OM02/Projects/KiCAD Libs/devices.pretty") (options "") (descr ""))
+	(lib (name "Push Buttons") (type "KiCad") (uri "/mnt/OM02/Projects/KiCAD Libs/Push Buttons.pretty") (options "") (descr ""))
+)
