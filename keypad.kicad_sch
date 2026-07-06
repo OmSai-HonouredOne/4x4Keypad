@@ -5,6 +5,193 @@
 	(uuid "ad0bbff0-1c6a-4b22-a868-3811d85ff8ff")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_US"
 			(pin_numbers
 				(hide yes)
@@ -382,260 +569,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+5V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+5V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+5V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+5V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:GND"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GND_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GND_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(junction
 		(at 158.75 86.36)
@@ -716,16 +649,16 @@
 		(uuid "60d255ef-dd22-4170-ab8c-ebbb95d5b637")
 	)
 	(junction
-		(at 123.19 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "634d072e-3d45-4a40-a0aa-195d3ccfe0c8")
-	)
-	(junction
 		(at 138.43 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6a940861-e0c7-49ca-9cde-76d57475f82b")
+	)
+	(junction
+		(at 123.19 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6d42cbd9-13c6-42ac-b14d-4c09b93b21a8")
 	)
 	(junction
 		(at 138.43 104.14)
@@ -855,6 +788,16 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 96.52) (xy 110.49 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14dc089f-7dd4-4435-9e68-8a40d5879eba")
+	)
+	(wire
+		(pts
 			(xy 151.13 116.84) (xy 151.13 124.46)
 		)
 		(stroke
@@ -862,6 +805,16 @@
 			(type default)
 		)
 		(uuid "150e31a5-ea81-4f22-aa49-736f97757e3f")
+	)
+	(wire
+		(pts
+			(xy 118.11 71.12) (xy 118.11 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "154b3f42-1d6a-435f-a64a-aab378b5c05d")
 	)
 	(wire
 		(pts
@@ -922,6 +875,16 @@
 			(type default)
 		)
 		(uuid "24905c53-1c86-4783-8f31-1ec2c8a3a00d")
+	)
+	(wire
+		(pts
+			(xy 113.03 99.06) (xy 110.49 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d96e961-c0f9-4449-a88c-6b9a2de788c0")
 	)
 	(wire
 		(pts
@@ -1095,6 +1058,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 71.12) (xy 118.11 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c72737a-77fc-4034-8259-38a7f4d2d520")
+	)
+	(wire
+		(pts
 			(xy 163.83 91.44) (xy 163.83 104.14)
 		)
 		(stroke
@@ -1142,6 +1115,16 @@
 			(type default)
 		)
 		(uuid "91828286-f9c6-4748-bbfe-2704319b7c10")
+	)
+	(wire
+		(pts
+			(xy 119.38 101.6) (xy 110.49 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93635f94-6c49-4cc0-a70c-20855eda0b34")
 	)
 	(wire
 		(pts
@@ -1212,6 +1195,16 @@
 			(type default)
 		)
 		(uuid "c8e5f9ce-9852-4340-afdd-586f61819ef3")
+	)
+	(wire
+		(pts
+			(xy 123.19 138.43) (xy 113.03 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9c1dd22-d630-48ca-b657-39fb9f01d0a3")
 	)
 	(wire
 		(pts
@@ -1295,7 +1288,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 124.46) (xy 123.19 124.46)
+			(xy 119.38 124.46) (xy 123.19 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1313,8 +1306,28 @@
 		)
 		(uuid "fd615f50-07a4-49f5-864e-4d2c15d073ef")
 	)
+	(wire
+		(pts
+			(xy 119.38 124.46) (xy 119.38 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdc9b075-c8b8-4d9f-aedf-7d47790bc1d6")
+	)
+	(wire
+		(pts
+			(xy 113.03 138.43) (xy 113.03 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff87decb-afaa-47f9-9ac7-af413963b099")
+	)
 	(label "AnalogOUT"
-		(at 111.76 124.46 0)
+		(at 119.38 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1322,6 +1335,26 @@
 			(justify left bottom)
 		)
 		(uuid "1472dc1c-09be-431b-b3b8-8c39d10828e6")
+	)
+	(label "5V"
+		(at 123.19 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d81ab231-7954-463d-9faf-5c7d16770ade")
+	)
+	(label "GND"
+		(at 123.19 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8994067-c74d-4cbe-a19a-b18951216c64")
 	)
 	(symbol
 		(lib_id "Switch:SW_Push_45deg")
@@ -1355,7 +1388,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 173.99 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -1435,7 +1468,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 161.29 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -1515,7 +1548,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 161.29 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -1595,7 +1628,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 135.89 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -1638,84 +1671,6 @@
 			(project "keypad"
 				(path "/ad0bbff0-1c6a-4b22-a868-3811d85ff8ff"
 					(reference "SW5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 123.19 138.43 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "293cd93d-76ed-4f5a-a484-c288b5d63d18")
-		(property "Reference" "#PWR02"
-			(at 123.19 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 123.19 143.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 123.19 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 123.19 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 123.19 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "58aa1c37-5500-42a5-90c7-208eec67c0ad")
-		)
-		(instances
-			(project "keypad"
-				(path "/ad0bbff0-1c6a-4b22-a868-3811d85ff8ff"
-					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -1835,7 +1790,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 173.99 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -1884,6 +1839,91 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 105.41 99.06 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "530f1d4e-acfd-46c8-a69f-c1c10dac90dc")
+		(property "Reference" "J1"
+			(at 102.87 97.7899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 102.87 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 105.41 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 105.41 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b2c2c72e-9348-497e-9966-bfa3badde937")
+		)
+		(pin "2"
+			(uuid "53d7efd5-5496-44ec-a2f2-77a0b5ec9971")
+		)
+		(pin "3"
+			(uuid "8f570fee-da0a-46c2-99d7-b9513d684274")
+		)
+		(instances
+			(project "keypad"
+				(path "/ad0bbff0-1c6a-4b22-a868-3811d85ff8ff"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push_45deg")
 		(at 135.89 101.6 0)
 		(unit 1)
@@ -1915,7 +1955,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 135.89 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -1964,84 +2004,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 123.19 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5a9b072a-71e5-47fd-8881-c956eda791b2")
-		(property "Reference" "#PWR01"
-			(at 123.19 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 123.19 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 123.19 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 123.19 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 123.19 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5b6efda7-1808-4e9e-aafb-932eb0296737")
-		)
-		(instances
-			(project "keypad"
-				(path "/ad0bbff0-1c6a-4b22-a868-3811d85ff8ff"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push_45deg")
 		(at 148.59 76.2 0)
 		(unit 1)
@@ -2073,7 +2035,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 148.59 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2153,7 +2115,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 135.89 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2233,7 +2195,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 161.29 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2393,7 +2355,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 148.59 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -2555,7 +2517,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 173.99 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -2635,7 +2597,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 135.89 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2879,7 +2841,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 148.59 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2959,7 +2921,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 148.59 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3119,7 +3081,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 173.99 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3279,7 +3241,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Push Buttons:TSF002"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 161.29 114.3 0)
 			(hide yes)
 			(show_name no)
